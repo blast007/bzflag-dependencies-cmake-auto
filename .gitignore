@@ -12,3 +12,8 @@ macOS-*/
 # Workflow automation files
 dependency-updates.json
 .venv/
+
+# Misc
+.DS_Store
+*.swp
+
