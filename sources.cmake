@@ -16,8 +16,8 @@ set(PDCURSES_HASH "SHA256=590dbe0f5835f66992df096d3602d0271103f90cf8557a5d124f69
 set(ZLIB_URL "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz")
 set(ZLIB_HASH "SHA256=02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584")
 
-set(CURL_URL "https://github.com/curl/curl/releases/download/curl-8_23_0/curl-8.23.0.tar.gz")
-set(CURL_HASH "SHA256=e3de77cfa6367083c776a26647fc9f633b538c06c3baa73d931a252ac8f72b49")
+set(CURL_URL "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.gz")
+set(CURL_HASH "SHA256=879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4")
 
 set(LIBPNG_URL "https://download.sourceforge.net/libpng/libpng-1.6.59.tar.gz")
 set(LIBPNG_HASH "SHA256=86a3e4b501f7f50e392c4e456ea158893e9a595b1c63eb88c7bb9f6cf8772dad")
